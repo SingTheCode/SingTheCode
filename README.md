@@ -2,7 +2,6 @@
   <h3>Welcome to Jaehyun Park's profile!<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40" alt="Waving hand"></h3>
   <p><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=9F88F7&width=450&lines=Developer+driving+customer+experience;Developer+improving+business+metrics" alt="Typing SVG" /></a></p>
   <p>
-    <a href="https://www.figma.com/design/43EsRY8JANa8jhMDXssuXn/%EB%B0%95%EC%9E%AC%ED%98%84-%EC%9D%B4%EB%A0%A5%EC%84%9C?node-id=0-1&t=l6xAL8SpZDWalAw4-1"><img src="https://img.shields.io/badge/Portfolio-000000?&style=for-the-badge&logo=figma&logoColor=white" height=25 alt="Portfolio"></a>
     <a href="https://singcotive.tistory.com/"><img src="https://img.shields.io/badge/Blog-EB531F?&style=for-the-badge&logo=tistory&logoColor=white" height=25 alt="Blog"></a>
     <a href="https://www.instagram.com/singco_tive"><img src="https://img.shields.io/badge/Instagram-E4405F?&style=for-the-badge&logo=instagram&logoColor=white" height=25 alt="Instagram"></a>
   </p>
